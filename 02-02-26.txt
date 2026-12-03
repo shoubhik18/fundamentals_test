@@ -1,0 +1,65 @@
+CSS : Cascading Styles Sheet
+-> To customize the layout of a html file  
+-> To beautify your content
+-> Give responsiveness to your Web page
+
+
+CSS Syntax:
+    selctor{
+        property : value;
+        property2 : value2;
+        property3 : value3;
+    }
+
+
+Types Of Css :
+
+1. Inline CSS:
+    In the tage itself will be maitaining a attribute as style 
+    Syntax:
+        <h1 style="color:aqua; font-size: 100px;" >
+            heading
+        </h1>
+2. Internal :
+    In the same html file, will be maintaining iside a style tag <style></style>
+
+3. External:
+    Maitaiining a separate file with .css extension
+
+
+Priority 
+    1.Inline
+    2. External / internal
+
+
+CSS Selectors:
+    1. Tag Selectors
+    2. ID and class
+    3. Attribute selctors 
+    4. Relational selectors
+    5. Universal Selectors ( * )
+
+
+
+1. Tag selector
+
+2. ID and class selctor:
+    Syntax:
+
+        ID: Used for uniqueness of the tag / element
+        <h1 id="heading" ></h1>
+
+        class: used to combine multiple tags to a particular group or funtionality
+        <h1 class="heading" ></h1>
+
+
+Examples :
+    font-size
+    font-weight
+    margin 
+    padding
+
+
+Measuring units:
+    1.px
+    2. rem/em
